@@ -3,6 +3,7 @@ A collection of useful websites, tools, and tips for everyone.
 
 ## Design
 - [Wrap](https://wrap.so/) - Create beautiful, shareable screenshots with ease.
+- [LobbyClip photo layout](https://www.lobbyclip.com/) - Combine two photos and download a layout PNG free without signup; separate video generation is paid.
 - [Haikei](https://haikei.app/) - Generate unique SVG design assets.
 - [ColorSpectrum](https://colorspectrum.design/) - Create beautiful color palettes and apply them directly to any image, illustration, ui, gradient, and more.
 - [Tweetify](https://xsgames.co/tweetify/) - Generate beautiful quote images from Tweets and share them anywhere.
